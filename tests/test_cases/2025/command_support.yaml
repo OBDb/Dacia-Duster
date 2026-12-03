@@ -251,6 +251,7 @@ unsupported_commands_by_ecu:
   - 7E0.0143:LOAD_ABS
   - 7E0.0144:EQ_RAT
   - 7E0.015C:EOT
+  - 7E0.0161:TQ_DD
   - 7E0.01A6:ODO
   - 7E0.222001:DUSTER_ECT
   - 7E0.222003:DUSTER_VSS
