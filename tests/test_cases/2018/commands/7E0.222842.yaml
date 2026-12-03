@@ -1,0 +1,5 @@
+command_id: 7E0.222842
+test_cases:
+- expected_values:
+    DUSTER_CYL2_MISFIRE_CNT: 3
+  response: '7E8056228420003'

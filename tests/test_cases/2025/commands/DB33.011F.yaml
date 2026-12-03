@@ -27,8 +27,8 @@ test_cases:
     18DAF11504411F1079
     18DAF1DA04411F10D9
 - expected_values:
-    RUNTM: 12829
-  response: 18DAF11504411F321D
+    RUNTM: 19212
+  response: 18DAF11504411F4B0C
 - expected_values:
     RUNTM: 0
   response: 18DAF1DA04411F0000

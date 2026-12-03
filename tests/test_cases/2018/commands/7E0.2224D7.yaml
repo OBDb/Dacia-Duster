@@ -1,0 +1,8 @@
+command_id: 7E0.2224D7
+test_cases:
+- expected_values:
+    DUSTER_MANIFOLD_P_LIN: 1000
+  response: 7E8056224D703E8
+- expected_values:
+    DUSTER_MANIFOLD_P_LIN: 1001
+  response: 7E8056224D703E9

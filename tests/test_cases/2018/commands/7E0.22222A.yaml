@@ -1,0 +1,8 @@
+command_id: 7E0.22222A
+test_cases:
+- expected_values:
+    DUSTER_REFRIG_P: 8.7
+  response: 7E80562222A0057
+- expected_values:
+    DUSTER_REFRIG_P: 8.8
+  response: 7E80562222A0058

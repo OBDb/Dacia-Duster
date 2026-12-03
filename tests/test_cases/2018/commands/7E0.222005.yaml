@@ -1,0 +1,8 @@
+command_id: 7E0.222005
+test_cases:
+- expected_values:
+    DUSTER_ECU_SUPPLY_V: 12.29
+  response: 7E80562200504CD
+- expected_values:
+    DUSTER_ECU_SUPPLY_V: 12.39
+  response: 7E80562200504D7

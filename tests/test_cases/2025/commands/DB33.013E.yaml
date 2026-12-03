@@ -10,5 +10,5 @@ test_cases:
     CATEMP12: 625.8
   response: 18DAF11504413E1A02
 - expected_values:
-    CATEMP12: 714.7
-  response: 18DAF11504413E1D7B
+    CATEMP12: 739.1
+  response: 18DAF11504413E1E6F

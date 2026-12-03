@@ -1,6 +1,9 @@
 command_id: DB33.010B
 test_cases:
 - expected_values:
+    MAP: 2
+  response: 18DAF11503410B02
+- expected_values:
     MAP: 3
   response: 18DAF11503410B03
 - expected_values:
@@ -18,6 +21,9 @@ test_cases:
 - expected_values:
     MAP: 11
   response: 18DAF11503410B0B
+- expected_values:
+    MAP: 13
+  response: 18DAF11503410B0D
 - expected_values:
     MAP: 99
   response: 18DAF11503410B63

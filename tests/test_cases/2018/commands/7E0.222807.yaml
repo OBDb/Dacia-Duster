@@ -1,0 +1,5 @@
+command_id: 7E0.222807
+test_cases:
+- expected_values:
+    DUSTER_IGN_TIMING_ADV: 128
+  response: '7E80462280780'

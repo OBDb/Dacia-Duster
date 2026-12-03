@@ -1,0 +1,17 @@
+command_id: 7E0.22243F
+test_cases:
+- expected_values:
+    DUSTER_INLET_AIR_T: 44.2
+  response: 7E80562243F0C64
+- expected_values:
+    DUSTER_INLET_AIR_T: 45
+  response: 7E80562243F0C6C
+- expected_values:
+    DUSTER_INLET_AIR_T: 46.5
+  response: 7E80562243F0C7B
+- expected_values:
+    DUSTER_INLET_AIR_T: 47.2
+  response: 7E80562243F0C82
+- expected_values:
+    DUSTER_INLET_AIR_T: 48
+  response: 7E80562243F0C8A

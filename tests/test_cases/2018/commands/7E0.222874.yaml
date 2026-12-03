@@ -1,0 +1,5 @@
+command_id: 7E0.222874
+test_cases:
+- expected_values:
+    DUSTER_MISFIRE_CNT: 9
+  response: '7E8056228740009'

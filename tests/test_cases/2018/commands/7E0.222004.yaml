@@ -1,0 +1,5 @@
+command_id: 7E0.222004
+test_cases:
+- expected_values:
+    DUSTER_ENGINE_TORQUE: -34
+  response: 7E8056220042DC0

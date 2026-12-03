@@ -1,0 +1,11 @@
+command_id: 7E0.22244A
+test_cases:
+- expected_values:
+    DUSTER_O2_DN_V: 1724
+  response: 7E80562244A06BC
+- expected_values:
+    DUSTER_O2_DN_V: 1758
+  response: 7E80562244A06DE
+- expected_values:
+    DUSTER_O2_DN_V: 1768
+  response: 7E80562244A06E8
