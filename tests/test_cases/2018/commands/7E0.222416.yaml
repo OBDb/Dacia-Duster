@@ -1,0 +1,8 @@
+command_id: 7E0.222416
+test_cases:
+- expected_values:
+    DUSTER_THROTTLE_POS_2: 16.2
+  response: '7E8056224160144'
+- expected_values:
+    DUSTER_THROTTLE_POS_2: 16.3
+  response: '7E8056224160146'

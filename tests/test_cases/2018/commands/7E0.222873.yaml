@@ -1,0 +1,5 @@
+command_id: 7E0.222873
+test_cases:
+- expected_values:
+    DUSTER_RICHNESS_ADAPT: 32768
+  response: '7E8056228738000'

@@ -10,6 +10,9 @@ test_cases:
     WARM_UPS: 189
   response: 18DAF115034130BD
 - expected_values:
+    WARM_UPS: 200
+  response: 18DAF115034130C8
+- expected_values:
     WARM_UPS: 255
   response: 18DAF115034130FF
 - expected_values:

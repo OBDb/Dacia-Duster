@@ -2,7 +2,7 @@ command_id: DB33.015D
 test_cases:
 - expected_values:
     FUEL_TIMING: -210
-  response: 18DAF11504415D6974
+  response: 18DAF11504415D615B
 - expected_values:
     FUEL_TIMING: -210
   response: 18DAF11504415D8E00
@@ -11,4 +11,4 @@ test_cases:
   response: 18DAF11504415DACFE
 - expected_values:
     FUEL_TIMING: -210
-  response: 18DAF11504415DC2B3
+  response: 18DAF11504415DC553

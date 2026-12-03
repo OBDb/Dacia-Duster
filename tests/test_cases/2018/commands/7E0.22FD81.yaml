@@ -1,0 +1,5 @@
+command_id: 7E0.22FD81
+test_cases:
+- expected_values:
+    DUSTER_MANIFOLD_P_SNS_V: 7.61719
+  response: 7E80562FD8179E0

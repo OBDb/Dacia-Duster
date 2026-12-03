@@ -1,0 +1,5 @@
+command_id: 7E0.222156
+test_cases:
+- expected_values:
+    DUSTER_TORQUEMETER_PROG: 4
+  response: '7E80462215604'

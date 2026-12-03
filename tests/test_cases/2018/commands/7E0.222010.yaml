@@ -1,0 +1,5 @@
+command_id: 7E0.222010
+test_cases:
+- expected_values:
+    DUSTER_MOTOR_STS: 32
+  response: '7E80462201020'

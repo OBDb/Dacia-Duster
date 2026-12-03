@@ -1,0 +1,5 @@
+command_id: 7E0.222852
+test_cases:
+- expected_values:
+    DUSTER_RICHNESS_REG_OFFSET: 0.128
+  response: '7E80462285280'

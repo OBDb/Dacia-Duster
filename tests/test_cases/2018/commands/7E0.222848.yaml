@@ -1,0 +1,5 @@
+command_id: 7E0.222848
+test_cases:
+- expected_values:
+    DUSTER_CYL2_KNOCK: 65535
+  response: 7E805622848FFFF

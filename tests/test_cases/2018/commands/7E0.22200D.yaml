@@ -1,0 +1,8 @@
+command_id: 7E0.22200D
+test_cases:
+- expected_values:
+    DUSTER_REFRIG_P_SNS_V: 1.32
+  response: 7E80562200D0084
+- expected_values:
+    DUSTER_REFRIG_P_SNS_V: 1.33
+  response: 7E80562200D0085

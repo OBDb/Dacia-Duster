@@ -1,0 +1,5 @@
+command_id: 7E0.222031
+test_cases:
+- expected_values:
+    DUSTER_IN_CAM_DEPHASING: 0
+  response: '7E8056220310000'

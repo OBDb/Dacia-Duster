@@ -1,0 +1,14 @@
+command_id: 7E0.22FD8B
+test_cases:
+- expected_values:
+    DUSTER_COOLANT_T_SNS_V: 1.04688
+  response: 7E80562FD8B10C0
+- expected_values:
+    DUSTER_COOLANT_T_SNS_V: 1.05469
+  response: 7E80562FD8B10E0
+- expected_values:
+    DUSTER_COOLANT_T_SNS_V: 1.07031
+  response: 7E80562FD8B1120
+- expected_values:
+    DUSTER_COOLANT_T_SNS_V: 1.08594
+  response: 7E80562FD8B1160

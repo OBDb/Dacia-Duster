@@ -1,9 +1,17 @@
 command_id: DB33.0115
 test_cases:
 - expected_values:
+    O2S12: 0.005
+    SHRTFT12: 0
+  response: 18DAF1150441150180
+- expected_values:
     O2S12: 0.09
     SHRTFT12: 0
   response: 18DAF1150441151280
+- expected_values:
+    O2S12: 0.725
+    SHRTFT12: 0
+  response: 18DAF1150441159180
 - expected_values:
     O2S12: 0.735
     SHRTFT12: 0

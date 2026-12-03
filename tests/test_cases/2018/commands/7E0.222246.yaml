@@ -1,0 +1,5 @@
+command_id: 7E0.222246
+test_cases:
+- expected_values:
+    DUSTER_IDLE_REG_INT_CORR: -1024
+  response: '7E8056222468000'

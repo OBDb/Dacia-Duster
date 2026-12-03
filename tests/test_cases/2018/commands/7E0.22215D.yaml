@@ -1,0 +1,5 @@
+command_id: 7E0.22215D
+test_cases:
+- expected_values:
+    DUSTER_TORQUEMETER_ADAPT_CORR: -17
+  response: 7E80562215D7FEF

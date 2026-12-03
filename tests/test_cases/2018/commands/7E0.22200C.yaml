@@ -1,0 +1,5 @@
+command_id: 7E0.22200C
+test_cases:
+- expected_values:
+    DUSTER_ACCEL_POT_V2: 0.366
+  response: 7E80562200C016E

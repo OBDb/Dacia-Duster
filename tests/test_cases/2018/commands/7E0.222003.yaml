@@ -1,0 +1,5 @@
+command_id: 7E0.222003
+test_cases:
+- expected_values:
+    DUSTER_VSS: 0
+  response: '7E8056220030000'

@@ -1,0 +1,5 @@
+command_id: 7E0.22284D
+test_cases:
+- expected_values:
+    DUSTER_KNOCK_AVG: 3
+  response: 7E80462284D03

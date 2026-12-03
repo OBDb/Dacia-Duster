@@ -1,0 +1,5 @@
+command_id: 7E0.222449
+test_cases:
+- expected_values:
+    DUSTER_O2_UP_V: 2466
+  response: 7E80562244909A2

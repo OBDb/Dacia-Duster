@@ -1,0 +1,5 @@
+command_id: 7E0.222057
+test_cases:
+- expected_values:
+    DUSTER_ALT_PWR: 250
+  response: '7E8056220570019'

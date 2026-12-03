@@ -1,0 +1,11 @@
+command_id: 7E0.222001
+test_cases:
+- expected_values:
+    DUSTER_ECT: 92.2
+  response: 7E8056220010E44
+- expected_values:
+    DUSTER_ECT: 93
+  response: 7E8056220010E4C
+- expected_values:
+    DUSTER_ECT: 93.7
+  response: 7E8056220010E53
