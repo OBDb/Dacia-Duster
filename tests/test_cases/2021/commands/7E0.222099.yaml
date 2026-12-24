@@ -1,0 +1,5 @@
+command_id: 7E0.222099
+test_cases:
+- expected_values:
+    DUSTER_ALT_LOAD: 37.2549
+  response: 7E8046220995F

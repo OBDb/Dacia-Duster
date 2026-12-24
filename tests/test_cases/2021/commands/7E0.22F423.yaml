@@ -1,0 +1,5 @@
+command_id: 7E0.22F423
+test_cases:
+- expected_values:
+    DUSTER_LPG_P: 228
+  response: 7E80562F42308E8

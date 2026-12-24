@@ -1,0 +1,5 @@
+command_id: 7E0.222021
+test_cases:
+- expected_values:
+    DUSTER_SNS_FEED_V1: 4.55
+  response: 7E80562202111C6

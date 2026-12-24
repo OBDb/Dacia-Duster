@@ -1,0 +1,5 @@
+command_id: 7E0.22218D
+test_cases:
+- expected_values:
+    DUSTER_HEAT_RESISTOR_CNT: 0
+  response: 7E80462218D00
