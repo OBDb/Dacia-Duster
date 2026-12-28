@@ -92,7 +92,7 @@
   ]},
 { "hdr": "7E0", "cmd": {"22": "2004"}, "freq": 1, "dbgfilter": { "to": 2017, "years": [2020], "from": 2022 },
   "signals": [
-    {"id": "DUSTER_ENGINE_TORQUE", "path": "Engine", "fmt": { "len": 16, "max": 1647.9687, "min": -400, "div": 32, "add": -400, "unit": "newtonMeters" }, "name": "Engine torque"}
+    {"id": "DUSTER_ENGINE_TORQUE", "path": "Engine", "fmt": { "len": 16, "max": 1647.9688, "min": -400, "div": 32, "add": -400, "unit": "newtonMeters" }, "name": "Engine torque"}
   ]},
 { "hdr": "7E0", "cmd": {"22": "2005"}, "freq": 1, "dbgfilter": { "to": 2017, "years": [2020], "from": 2022 },
   "signals": [
@@ -160,7 +160,7 @@
   ]},
 { "hdr": "7E0", "cmd": {"22": "202E"}, "freq": 1, "dbgfilter": { "to": 2017, "years": [2020], "from": 2022 },
   "signals": [
-    {"id": "DUSTER_ACCEL_POS", "path": "Movement", "fmt": { "len": 16, "max": 81.9187, "div": 800, "unit": "percent" }, "name": "Accelerator pedal position"}
+    {"id": "DUSTER_ACCEL_POS", "path": "Movement", "fmt": { "len": 16, "max": 81.9188, "div": 800, "unit": "percent" }, "name": "Accelerator pedal position"}
   ]},
 { "hdr": "7E0", "cmd": {"22": "2030"}, "freq": 1, "dbgfilter": { "to": 2017, "from": 2020 },
   "signals": [
@@ -212,11 +212,11 @@
   ]},
 { "hdr": "7E0", "cmd": {"22": "209A"}, "freq": 1, "dbgfilter": { "to": 2017, "years": [2020], "from": 2022 },
   "signals": [
-    {"id": "DUSTER_IDLE_ADAPT_CORR", "path": "Engine", "fmt": { "len": 16, "max": 1023.9687, "min": -1024, "div": 32, "add": -1024, "sign": true, "unit": "newtonMeters" }, "name": "Idle adaptive correction"}
+    {"id": "DUSTER_IDLE_ADAPT_CORR", "path": "Engine", "fmt": { "len": 16, "max": 1023.9688, "min": -1024, "div": 32, "add": -1024, "sign": true, "unit": "newtonMeters" }, "name": "Idle adaptive correction"}
   ]},
 { "hdr": "7E0", "cmd": {"22": "210E"}, "freq": 1, "dbgfilter": { "to": 2017, "years": [2020], "from": 2022 },
   "signals": [
-    {"id": "DUSTER_ENGINE_ROT_COUNT", "path": "Engine", "fmt": { "len": 32, "max": 4294.9672, "div": 1000000, "unit": "scalar" }, "name": "Engine rotation count"}
+    {"id": "DUSTER_ENGINE_ROT_COUNT", "path": "Engine", "fmt": { "len": 32, "max": 4294.9673, "div": 1000000, "unit": "scalar" }, "name": "Engine rotation count"}
   ]},
 { "hdr": "7E0", "cmd": {"22": "2156"}, "freq": 1, "dbgfilter": { "to": 2017, "from": 2019 },
   "signals": [
@@ -256,7 +256,7 @@
   ]},
 { "hdr": "7E0", "cmd": {"22": "2246"}, "freq": 1, "dbgfilter": { "to": 2017, "years": [2020], "from": 2022 },
   "signals": [
-    {"id": "DUSTER_IDLE_REG_INT_CORR", "path": "Engine", "fmt": { "len": 16, "max": 1023.9687, "min": -1024, "div": 32, "add": -1024, "sign": true, "unit": "newtonMeters" }, "name": "Idle regulation integral correction"}
+    {"id": "DUSTER_IDLE_REG_INT_CORR", "path": "Engine", "fmt": { "len": 16, "max": 1023.9688, "min": -1024, "div": 32, "add": -1024, "sign": true, "unit": "newtonMeters" }, "name": "Idle regulation integral correction"}
   ]},
 { "hdr": "7E0", "cmd": {"22": "2401"}, "freq": 1, "dbgfilter": { "to": 2017, "years": [2020], "from": 2022 },
   "signals": [
@@ -436,15 +436,15 @@
   ]},
 { "hdr": "7E0", "cmd": {"22": "FD81"}, "freq": 1, "dbgfilter": { "to": 2017, "from": 2020 },
   "signals": [
-    {"id": "DUSTER_MANIFOLD_P_SNS_V", "path": "Engine", "fmt": { "len": 16, "max": 15.9997, "div": 4096, "unit": "volts" }, "name": "Manifold pressure sensor voltage"}
+    {"id": "DUSTER_MANIFOLD_P_SNS_V", "path": "Engine", "fmt": { "len": 16, "max": 15.9998, "div": 4096, "unit": "volts" }, "name": "Manifold pressure sensor voltage"}
   ]},
 { "hdr": "7E0", "cmd": {"22": "FD83"}, "freq": 1, "dbgfilter": { "to": 2018, "from": 2020 },
   "signals": [
-    {"id": "DUSTER_AIR_INLET_T_SNS_V", "path": "Engine", "fmt": { "len": 16, "max": 15.9997, "div": 4096, "unit": "volts" }, "name": "Air inlet temperature sensor voltage"}
+    {"id": "DUSTER_AIR_INLET_T_SNS_V", "path": "Engine", "fmt": { "len": 16, "max": 15.9998, "div": 4096, "unit": "volts" }, "name": "Air inlet temperature sensor voltage"}
   ]},
 { "hdr": "7E0", "cmd": {"22": "FD8B"}, "freq": 1, "dbgfilter": { "to": 2017, "years": [2020], "from": 2022 },
   "signals": [
-    {"id": "DUSTER_COOLANT_T_SNS_V", "path": "Engine", "fmt": { "len": 16, "max": 15.9997, "div": 4096, "unit": "volts" }, "name": "Coolant temperature sensor voltage"}
+    {"id": "DUSTER_COOLANT_T_SNS_V", "path": "Engine", "fmt": { "len": 16, "max": 15.9998, "div": 4096, "unit": "volts" }, "name": "Coolant temperature sensor voltage"}
   ]}
 ]
 }
