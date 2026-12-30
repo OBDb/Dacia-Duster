@@ -4,11 +4,11 @@ test_cases:
     DUSTER_EST_OIL_T: -39.5
   response: 7E805622007091F
 - expected_values:
-    DUSTER_EST_OIL_T: -16.5
-  response: 7E8056220070A05
-- expected_values:
     DUSTER_EST_OIL_T: 8
   response: 7E8056220070AFA
+- expected_values:
+    DUSTER_EST_OIL_T: 34.5
+  response: 7E8056220070C03
 - expected_values:
     DUSTER_EST_OIL_T: 151.5
   response: '7E8056220071095'
